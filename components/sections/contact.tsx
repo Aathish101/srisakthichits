@@ -33,7 +33,7 @@ export function Contact() {
       `Email: ${formData.email}\n\n` +
       `Message:\n${formData.message}`
 
-    window.open(`https://wa.me/917200102220?text=${encodeURIComponent(text)}`, '_blank')
+    window.open(`https://wa.me/918940341156?text=${encodeURIComponent(text)}`, '_blank')
     setSent(true)
     setFormData({ name: '', phone: '', email: '', message: '' })
   }
