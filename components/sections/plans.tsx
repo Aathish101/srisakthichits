@@ -32,7 +32,7 @@ const plans = [
   {
     amount: '₹4 Lakh',
     monthly: '₹20,000',
-    duration: '21 months',
+    duration: '21 months',    
     popular: false,
     perks: ['Premium tier', 'Maximum capital access', 'Concierge service'],
   },
@@ -81,7 +81,7 @@ function TiltCard({ plan, index }: { plan: (typeof plans)[number]; index: number
           <span className="text-sm text-muted-foreground">/ month</span>
         </div>
         <p className="mt-1 text-sm text-muted-foreground">
-          {plan.duration} · {plan.members}
+          {/* {plan.duration} · {plan.members} */}
         </p>
 
         <ul className="mt-6 space-y-3">
@@ -94,15 +94,13 @@ function TiltCard({ plan, index }: { plan: (typeof plans)[number]; index: number
         </ul>
 
         <Button
-          asChild
+          render={<Link href="#contact">Join Now</Link>}
           className={`mt-7 w-full ${
             plan.popular
               ? 'bg-primary text-primary-foreground hover:bg-gold-soft'
               : 'border border-primary/40 bg-transparent text-foreground hover:bg-primary/10'
           }`}
-        >
-          <Link href="/portal">Join Now</Link>
-        </Button>
+        />
       </motion.div>
     </Reveal>
   )

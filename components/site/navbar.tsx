@@ -9,9 +9,9 @@ import { Button } from '@/components/ui/button'
 import { cn } from '@/lib/utils'
 
 const links = [
+  { label: 'Home', href: '/' },
   { label: 'Plans', href: '#plans' },
   { label: 'How It Works', href: '#how-it-works' },
-  { label: 'Calculator', href: '#calculator' },
   { label: 'About', href: '#about' },
   { label: 'Knowledge', href: '#knowledge' },
   { label: 'Contact', href: '#contact' },
@@ -73,12 +73,14 @@ export function Navbar() {
         </div>
 
         <div className="hidden items-center gap-2 md:flex">
-          <Button asChild variant="ghost" className="text-foreground hover:text-primary hover:bg-primary/10">
-            <Link href="/portal">Member Login</Link>
-          </Button>
-          <Button asChild className="bg-primary text-primary-foreground hover:bg-gold-soft">
-            <Link href="#plans">Join Now</Link>
-          </Button>
+          <Button
+            render={
+              <Link href="#contact">
+                Enquire Now
+              </Link>
+            }
+            className="bg-primary text-primary-foreground hover:bg-gold-soft"
+          />
         </div>
 
         <button
@@ -109,12 +111,14 @@ export function Navbar() {
               </Link>
             ))}
             <div className="mt-2 flex gap-2">
-              <Button asChild variant="outline" className="flex-1 border-primary/40 text-foreground">
-                <Link href="/portal">Member Login</Link>
-              </Button>
-              <Button asChild className="flex-1 bg-primary text-primary-foreground">
-                <Link href="#plans">Join Now</Link>
-              </Button>
+              <Button
+              render={
+                <Link href="#contact">
+                  Enquire Now
+                </Link>
+              }
+              className="flex-1 bg-primary text-primary-foreground"
+            />
             </div>
           </motion.div>
         )}

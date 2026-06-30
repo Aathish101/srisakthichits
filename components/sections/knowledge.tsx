@@ -2,7 +2,6 @@
 
 import Image from 'next/image'
 import { motion } from 'framer-motion'
-import { ArrowUpRight } from 'lucide-react'
 import { Reveal, SectionHeading } from '@/components/site/reveal'
 
 const posts = [
@@ -66,10 +65,7 @@ export function Knowledge() {
                     {p.title}
                   </h3>
                   <p className="mt-2 text-sm text-muted-foreground">{p.desc}</p>
-                  <span className="mt-4 inline-flex items-center gap-1 text-sm font-medium text-primary">
-                    Read more
-                    <ArrowUpRight className="h-4 w-4 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
-                  </span>
+                  <div className="mt-4 h-4" />
                 </div>
               </motion.article>
             </Reveal>

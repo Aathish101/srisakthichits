@@ -27,6 +27,7 @@ export function Hero() {
 
   return (
     <section
+      id="home"
       ref={ref}
       onMouseMove={onMove}
       className="radial-navy relative flex min-h-screen items-center justify-center overflow-hidden pt-24"
@@ -99,34 +100,32 @@ export function Hero() {
           className="mt-9 flex flex-col items-center gap-3 sm:flex-row"
         >
           <Button
-            asChild
+            render={
+              <Link href="#plans">
+                Explore Plans
+                <ArrowRight className="ml-1 h-4 w-4 transition-transform group-hover:translate-x-1" />
+              </Link>
+            }
             size="lg"
             className="bg-primary text-primary-foreground hover:bg-gold-soft gold-glow group"
-          >
-            <Link href="#plans">
-              Explore Plans
-              <ArrowRight className="ml-1 h-4 w-4 transition-transform group-hover:translate-x-1" />
-            </Link>
-          </Button>
+          />
           <Button
-            asChild
+            render={<Link href="#contact">Join Now</Link>}
             size="lg"
             variant="outline"
             className="border-primary/40 bg-transparent text-foreground hover:bg-primary/10"
-          >
-            <Link href="/portal">Join Now</Link>
-          </Button>
+          />
           <Button
-            asChild
+            render={
+              <Link href="#contact">
+                <Phone className="mr-1 h-4 w-4" />
+                Contact Us
+              </Link>
+            }
             size="lg"
             variant="ghost"
             className="text-foreground hover:bg-primary/10 hover:text-primary"
-          >
-            <Link href="#contact">
-              <Phone className="mr-1 h-4 w-4" />
-              Contact Us
-            </Link>
-          </Button>
+          />
         </motion.div>
 
         <motion.div

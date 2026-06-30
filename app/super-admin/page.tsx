@@ -127,7 +127,7 @@ export default function SuperAdminPage() {
                     borderRadius: 12,
                     color: '#f3f1ea',
                   }}
-                  formatter={(v: number) => `${v}%`}
+                  //formatter={(v: number) => `${v}%`}
                 />
               </PieChart>
             </ResponsiveContainer>

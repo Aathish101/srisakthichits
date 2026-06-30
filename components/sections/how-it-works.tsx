@@ -5,11 +5,11 @@ import { UserPlus, CalendarClock, Gavel, Trophy, CheckCircle2 } from 'lucide-rea
 import { Reveal, SectionHeading } from '@/components/site/reveal'
 
 const steps = [
-  { icon: UserPlus, title: 'Join Group', desc: 'Choose a chit value and become part of a verified member group.' },
-  { icon: CalendarClock, title: 'Monthly Contribution', desc: 'Contribute a fixed amount every month through the secure portal.' },
-  { icon: Gavel, title: 'Auction Process', desc: 'Members bid transparently each month for the prize fund.' },
-  { icon: Trophy, title: 'Prize Money', desc: 'The winning member receives the lump sum when they need it most.' },
-  { icon: CheckCircle2, title: 'Completion', desc: 'Every member benefits by the end of the chit cycle. Wealth, shared.' },
+  { icon: UserPlus, title: 'Choose Your Chit', desc: 'Select a plan that fits your goals and financial rhythm.' },
+  { icon: CalendarClock, title: 'Monthly Contribution', desc: 'Contribute a fixed amount each month with clear, predictable terms.' },
+  { icon: Gavel, title: 'Transparent Chit Process', desc: 'A clear auction process ensures fairness and trust for all participants.' },
+  { icon: Trophy, title: 'Fund Benefit', desc: 'The winning member receives the pooled prize while others share the savings.' },
+  { icon: CheckCircle2, title: 'Completion', desc: 'At the end of the cycle, every participant has gained savings and access to capital.', },
 ]
 
 export function HowItWorks() {

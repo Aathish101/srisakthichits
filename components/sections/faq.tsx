@@ -23,7 +23,7 @@ const faqs = [
   },
   {
     q: 'Can I track my payments online?',
-    a: 'Yes. Our premium member portal lets you view due dates, payment history, auction updates, and download receipts and statements anytime, from any device.',
+    a: 'Yes. Our team provides timely updates and account support to keep you informed about your contributions and auction status.',
   },
   {
     q: 'What happens if I miss a payment?',
@@ -40,7 +40,7 @@ export function FAQ() {
           title={<>Questions, <span className="text-gradient-gold">answered</span></>}
         />
         <Reveal className="mt-14">
-          <Accordion type="single" collapsible className="space-y-4">
+          <Accordion className="space-y-4">
             {faqs.map((f, i) => (
               <AccordionItem
                 key={i}
